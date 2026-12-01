@@ -259,7 +259,6 @@ NASA C-MAPSS (Commercial Modular Aero-Propulsion System Simulation) turbofan eng
 
 **Tejas Thete**
 
-B.Tech — Artificial Intelligence & Data Science
 
 ---
 
